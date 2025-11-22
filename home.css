@@ -1,0 +1,188 @@
+/* Global Styles */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; /* Light gray background color */
+    color: #333; /* Dark text color */
+  }
+  
+  /* Header Styles */
+  
+  header {
+    background-color: #6a1b9a; /* Purple header background color */
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .logo img {
+    max-width: 100px;
+  }
+  
+  .nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .nav-links li {
+    display: inline-block;
+    margin-left: 20px;
+  }
+  
+  .nav-links a {
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  .nav-links a:hover {
+    color: #e2e2e2;
+  }
+  
+  .text-center {
+    text-align: center;
+    margin-top: 40px;
+  }
+  
+  h1 {
+    margin: 0;
+    font-size: 48px;
+    font-weight: bold;
+  }
+  
+  .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #6a1b9a; /* Purple button text color */
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .btn:hover {
+    background-color: #e2e2e2; /* Light gray on hover */
+    color: #6a1b9a; /* Maintain purple text color on hover */
+  }
+  
+  /* Main Styles */
+  
+  main {
+    padding: 20px;
+  }
+  
+  .map {
+    height: 300px;
+    margin-top: 20px;
+  }
+  
+  .form {
+    margin-top: 40px;
+  }
+  
+  .form input,
+  .form textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .form textarea {
+    resize: vertical;
+  }
+  
+  .form button {
+    background-color: #6a1b9a; /* Purple button background color */
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .form button:hover {
+    background-color: #4a148c; /* Darker purple on hover */
+  }
+  
+  /* Footer Styles */
+  
+  footer {
+    background-color: #6a1b9a; /* Purple footer background color */
+    color: #fff;
+    padding: 20px;
+  }
+  
+  .footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .footer-top-container {
+    display: flex;
+    justify-content: space-between;
+    
+  }
+  
+  .footer-logo img {
+    max-width: 100px;
+  }
+  
+  .footer-links {
+    list-style: none;
+    padding: 5px;
+    margin: 0;
+    
+  }
+  
+  .footer-links li a {
+    margin-bottom: 10px;
+    text-decoration:none;
+    color: white;
+    
+
+  
+  }
+  
+  .footer-college h3 {
+    margin-top: 0;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  /* Responsive Styles */
+  
+  @media screen and (max-width: 768px) {
+    .nav-links {
+      display: none;
+    }
+  
+    .nav-links.active {
+      display: block;
+    }
+  
+    .nav-links li {
+      display: block;
+      text-align: center;
+    }
+  
+    .logo img {
+      max-width: 80px;
+    }
+  
+    .btn {
+      display: block;
+      margin: 0 auto;
+    }
+  }
+  
